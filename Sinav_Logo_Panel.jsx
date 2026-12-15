@@ -12,7 +12,11 @@
     var ASSET = new Folder(HERE.fsName + "/sinav_logo_panel");
     var LIB = new File(ASSET.fsName + "/sinav_logo_lib.aep");
     var KJSON = new File(ASSET.fsName + "/kurumlar.json");
-    var UV = $.getenv("HOME") + "/.local/bin/uv";
+    var UV = (function () {                                                          // uv in the usual places (mac + win)
+        var h = $.getenv("HOME") || $.getenv("USERPROFILE") || "", c = [h + "/.local/bin/uv", "/opt/homebrew/bin/uv", "/usr/local/bin/uv", h + "/.cargo/bin/uv", h + "\\.local\\bin\\uv.exe"];
+        for (var i = 0; i < c.length; i++) if (new File(c[i]).exists) return c[i];
+        return c[0];
+    })();
 
     // ---------------- house standard ----------------
     // stacked branch line = the HORASAN one (S5/DATA/name_line.py, measured on K09): cap 124 px and gap 85 px on a 2580 px logo
@@ -306,9 +310,15 @@
     };
     btRef.onClick = function () {
         var py = ASSET.fsName + "/make_kurumlar.py";
-        if (!new File(UV).exists) { alert("uv bulunamadı. Terminal:\nuv run --with openpyxl --with pillow --with numpy python -I \"" + py + "\""); return; }
+        // S5 folder (has S5_LIST.xlsx + DATA/): remembered per PC; asked once when it isn't found
+        var S5 = app.settings.haveSetting("SinavLogo", "S5") ? app.settings.getSetting("SinavLogo", "S5") : "";
+        if (!S5 || !new File(S5 + "/S5_LIST.xlsx").exists) {
+            var f = Folder.selectDialog("S5 klasörünü seç (içinde S5_LIST.xlsx ve DATA var)");
+            if (!f) return; S5 = f.fsName; app.settings.saveSetting("SinavLogo", "S5", S5);
+        }
+        if (!new File(UV).exists) { alert("uv bulunamadı (https://docs.astral.sh/uv/). Terminal:\nuv run --with openpyxl --with pillow --with numpy python -I \"" + py + "\" \"" + S5 + "\""); return; }
         stK.text = "yenileniyor…";
-        var out = system.callSystem("\"" + UV + "\" run --with openpyxl --with pillow --with numpy python -I \"" + py + "\" 2>&1");
+        var out = system.callSystem("\"" + UV + "\" run --with openpyxl --with pillow --with numpy python -I \"" + py + "\" \"" + S5 + "\" 2>&1");
         DATA = readJSON(KJSON); KUR = DATA ? DATA.kurumlar : []; fillKur(); stS.text = String(out).replace(/\s+$/, "").split("\n").pop();
     };
 

@@ -1,2 +1,2 @@
-tools/build_lib.log
 .DS_Store
+tools/*.log

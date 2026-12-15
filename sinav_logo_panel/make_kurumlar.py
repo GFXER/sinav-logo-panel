@@ -84,5 +84,5 @@ for k in sorted(rows, key=lambda x: int(x[1:])):
     out.append(dict(id=k, label="%s %s%s%s" % (k, o["n1"], " (%s)" % o["n2"].replace("Sınav ", "") if o["n2"] else "", "  [PASİF]" if o["pasif"] else ""),
                     type=typ, name=name, adres=L, adres_size=s, tel=tel, tel_size=60 if len(tel) < 3 else 54, pasif=o["pasif"]))
 out.sort(key=lambda d: (d["pasif"], int(d["id"][1:])))   # active first
-json.dump(dict(source=src, s5=S5, kurumlar=out), open(os.path.join(HERE, "kurumlar.json"), "w"), ensure_ascii=True, indent=0)
+json.dump(dict(source=os.path.basename(str(src)), s5=os.path.basename(S5.rstrip("/")), kurumlar=out), open(os.path.join(HERE, "kurumlar.json"), "w"), ensure_ascii=True, indent=0)
 print("kurumlar.json: %d kurum (%d active) from %s" % (len(out), sum(not d["pasif"] for d in out), src))

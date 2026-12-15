@@ -5,7 +5,7 @@ try{
  else{
  if(app.project.file!=null||app.project.numItems>0) app.project.close(CloseOptions.DO_NOT_SAVE_CHANGES);
  app.newProject(); try{app.project.workingSpace="sRGB IEC61966-2.1";}catch(e){}
- $.global.SINAV_LOGO_NO_UI=true; $.evalFile(new File("/Users/abbasamiraslanov/Desktop/mcpvideokurgu/_github/sinav-logo-panel/Sinav_Logo_Panel.jsx")); var A=$.global.SinavLogoAPI;
+ $.global.SINAV_LOGO_NO_UI=true; $.evalFile(new File(new File($.fileName).parent.parent.fsName + "/Sinav_Logo_Panel.jsx")); var A=$.global.SinavLogoAPI;
  var K={};var ks=A.kurumlar();for(var i=0;i<ks.length;i++)K[ks[i].id]=ks[i];
  function P(id,extra){var k=K[id];var p={type:k.type,name:k.name,adres:k.adres,tel:k.tel,adrSize:k.adres_size,mode:"renkli",dur:3};for(var x in extra)p[x]=extra[x];return p;}
  function C(name,w,h,fps,dur){var c=app.project.items.addComp(name,w,h,1,dur||10,fps||60);c.openInViewer();return c;}
