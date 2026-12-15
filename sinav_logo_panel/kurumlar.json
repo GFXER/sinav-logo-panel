@@ -1,0 +1,715 @@
+{
+"source": "S5_LIST.xlsx",
+"s5": "/Users/abbasamiraslanov/Desktop/mcpvideokurgu/04_projects/S5/",
+"kurumlar": [
+{
+"id": "K01",
+"label": "K01 Afyon (\u0130leri Kurs)",
+"type": "IK",
+"name": "AFYONKARAH\u0130SAR",
+"adres": [
+"Sel\u00e7uklu Mah. Atat\u00fcrk Cd. No:40/A",
+"Merkez / Afyonkarahisar",
+"Dumlup\u0131nar Mah. S\u00fcleyman G\u00f6ncer Cd.",
+"Diler \u0130\u015f Mrk. Kat:1 No:13/201"
+],
+"adres_size": 36,
+"tel": [
+"0 (506) 586 89 92",
+"0 (532) 399 42 03"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K02",
+"label": "K02 Ba\u011fl\u0131ca (\u0130leri Kurs)",
+"type": "IK",
+"name": "BA\u011eLICA",
+"adres": [
+"Ba\u011fl\u0131ca Mah. Ba\u011fl\u0131ca Bulvar\u0131 63/A-B",
+"Etimesgut / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 234 55 50",
+"0 (553) 235 70 50"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K04",
+"label": "K04 Bolu (\u0130leri Kurs)",
+"type": "IK",
+"name": "BOLU",
+"adres": [
+"Tabaklar Mah. \u015eenel Sk. No:49",
+"Merkez / Bolu"
+],
+"adres_size": 42,
+"tel": [
+"0 (505) 816 09 68"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K06",
+"label": "K06 \u00c7ank\u0131r\u0131 (\u0130leri Kurs)",
+"type": "IK",
+"name": "\u00c7ANKIRI",
+"adres": [
+"Fatih Mah. Yaprakl\u0131 Blv. B Blok No:1",
+"Merkez / \u00c7ank\u0131r\u0131"
+],
+"adres_size": 42,
+"tel": [
+"0 (376) 213 01 18",
+"0 (506) 665 88 56"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K08",
+"label": "K08 Erzincan (\u0130leri Kurs)",
+"type": "IK",
+"name": "ERZ\u0130NCAN",
+"adres": [
+"K\u0131z\u0131lay Mah.",
+"Nusret \u00c7etinkaya Cad. No:18",
+"Merkez / Erzincan"
+],
+"adres_size": 42,
+"tel": [
+"0 (554) 559 55 24"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K09",
+"label": "K09 Horasan (\u0130leri Kurs)",
+"type": "IK",
+"name": "HORASAN",
+"adres": [
+"Recep Tayyip Erdo\u011fan Mah. \u015eehit Bahattin",
+"Uslu Cad. No:8C (\u015eok Market \u00fcst\u00fc)",
+"Horasan / Erzurum"
+],
+"adres_size": 36,
+"tel": [
+"0 (545) 458 85 30"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K10",
+"label": "K10 K\u0131z\u0131lay (\u0130leri Kurs)",
+"type": "IK",
+"name": "KIZILAY",
+"adres": [
+"Atat\u00fcrk Bulvar\u0131 No:70",
+"K\u0131z\u0131lay / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 418 99 20"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K11",
+"label": "K11 K\u00fc\u00e7\u00fck\u00e7ekmece (\u0130leri Kurs)",
+"type": "IK",
+"name": "K\u00dc\u00c7\u00dcK\u00c7EKMECE",
+"adres": [
+"Yenimahalle Mah.",
+"Cengiz Sk. No:2/6 Kat:3",
+"K\u00fc\u00e7\u00fck\u00e7ekmece / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (542) 629 54 04"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K12",
+"label": "K12 L\u00fcleburgaz (\u0130leri Kurs)",
+"type": "IK",
+"name": "L\u00dcLEBURGAZ",
+"adres": [
+"Kurtulu\u015f Mah. \u0130stasyon Cad. No:57/2",
+"L\u00fcleburgaz / K\u0131rklareli"
+],
+"adres_size": 42,
+"tel": [
+"0 (288) 417 81 11",
+"0 (506) 504 43 50"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K13",
+"label": "K13 Polatl\u0131 (\u0130leri Kurs)",
+"type": "IK",
+"name": "POLATLI",
+"adres": [
+"Cumhuriyet Mah.",
+"Ergenekon Cad. No:15/3",
+"Polatl\u0131 / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 911 90 02",
+"0 (532) 286 40 96"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K14",
+"label": "K14 Pursaklar (\u0130leri Kurs)",
+"type": "IK",
+"name": "PURSAKLAR",
+"adres": [
+"Merkez Mah. Havuz Sk. No:1",
+"Pursaklar / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 328 54 44"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K15",
+"label": "K15 Sancaktepe (\u0130leri Kurs)",
+"type": "IK",
+"name": "SANCAKTEPE",
+"adres": [
+"\u0130n\u00f6n\u00fc Mah. Termal Sk. No:4, Samand\u0131ra",
+"Sancaktepe / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (216) 620 88 88",
+"0 (530) 494 91 14"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K16",
+"label": "K16 Sel\u00e7uklu (\u0130leri Kurs)",
+"type": "IK",
+"name": "SEL\u00c7UKLU",
+"adres": [
+"\u015eeyh \u015eamil Mah.",
+"Do\u00e7. Dr. Halil \u00dcr\u00fcn Cad. No:23/107",
+"Sel\u00e7uklu / Konya"
+],
+"adres_size": 42,
+"tel": [
+"0 (332) 265 05 34"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K17",
+"label": "K17 \u00dcmraniye (\u0130leri Kurs)",
+"type": "IK",
+"name": "\u00dcMRAN\u0130YE",
+"adres": [
+"\u0130stiklal Mah. Alemda\u011f Cad.",
+"No:188 A\u011fao\u011flu Pasaj\u0131 Kat:2",
+"\u00dcmraniye / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (216) 328 51 95",
+"0 (530) 155 73 01"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K18",
+"label": "K18 \u00dcsk\u00fcdar (\u0130leri Kurs)",
+"type": "IK",
+"name": "\u00dcSK\u00dcDAR",
+"adres": [
+"Altunizade Mah.",
+"Nuhkuyusu Cad. No:106",
+"\u00dcsk\u00fcdar / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (216) 651 92 93",
+"0 (549) 651 92 93",
+"0 (530) 248 82 23"
+],
+"tel_size": 54,
+"pasif": false
+},
+{
+"id": "K20",
+"label": "K20 Ahimesut (Koleji)",
+"type": "KOLEJ",
+"name": "AH\u0130MESUT",
+"adres": [
+"Ahimesut Mah. 1893. Sk. No:1",
+"Etimesgut / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 261 60 06",
+"0 (552) 235 22 33"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K23",
+"label": "K23 \u00c7ekmek\u00f6y (Koleji)",
+"type": "KOLEJ",
+"name": "\u00c7EKMEK\u00d6Y",
+"adres": [
+"Merkez Mah. \u00c7avu\u015fba\u015f\u0131 Yolu Cad.",
+"Ho\u015fba\u011f Sk. No:3/2",
+"\u00c7ekmek\u00f6y / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (216) 640 28 08"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K24",
+"label": "K24 Elvankent (Koleji)",
+"type": "KOLEJ",
+"name": "ELVANKENT",
+"adres": [
+"Ye\u015filova Mah. 4001. Cad. No:22/AA",
+"Etimesgut / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 269 20 20",
+"0 (507) 129 30 22"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K25",
+"label": "K25 Etlik (Koleji)",
+"type": "KOLEJ",
+"name": "ETL\u0130K KAMP\u00dcS\u00dc\nA\u015eA\u011eI E\u011eLENCE",
+"adres": [
+"Emrah Mah. Yavrukurt Sk.",
+"No:15, A\u015fa\u011f\u0131e\u011flence",
+"Ke\u00e7i\u00f6ren / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 323 70 80",
+"0 (312) 323 89 89"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K26",
+"label": "K26 Ke\u00e7i\u00f6ren (Koleji)",
+"type": "KOLEJ",
+"name": "KE\u00c7\u0130\u00d6REN\nIHLAMURVAD\u0130 KAMP\u00dcS\u00dc",
+"adres": [
+"\u015eefkat Mah. 57. Sk. No:28",
+"Ihlamur Vadi Kamp\u00fcs\u00fc",
+"Ke\u00e7i\u00f6ren / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 338 07 07",
+"0 (552) 128 28 80"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K27",
+"label": "K27 Ke\u00e7i\u00f6ren (Koleji)",
+"type": "KOLEJ",
+"name": "KE\u00c7\u0130\u00d6REN\nIHLAMURVAD\u0130 KAMP\u00dcS\u00dc",
+"adres": [
+"\u015eefkat Mah. 57. Sk. No:28",
+"Ihlamur Vadi Kamp\u00fcs\u00fc",
+"Ke\u00e7i\u00f6ren / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 338 07 07",
+"0 (552) 128 28 80"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K28",
+"label": "K28 Merzifon (Koleji)",
+"type": "KOLEJ",
+"name": "MERZ\u0130FON",
+"adres": [
+"K\u00fcmbet Hatun, D100 Bah\u00e7ecik",
+"Merzifon / Amasya"
+],
+"adres_size": 42,
+"tel": [
+"0 (358) 513 65 95"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K30",
+"label": "K30 Pursaklar (Koleji)",
+"type": "KOLEJ",
+"name": "PURSAKLAR",
+"adres": [
+"Fatih Mah. Abac\u0131 Sk. No:2/1",
+"Pursaklar / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 328 28 72"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K32",
+"label": "K32 Yenimahalle (Koleji)",
+"type": "KOLEJ",
+"name": "YEN\u0130MAHALLE",
+"adres": [
+"I\u015f\u0131nlar Mah. Bergama Sk. No:10",
+"Yenimahalle / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 315 07 25"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K33",
+"label": "K33 Be\u015fikta\u015f (Anadolu Liseleri)",
+"type": "AL",
+"name": "BE\u015e\u0130KTA\u015e",
+"adres": [
+"Esentepe Mah.",
+"Kore \u015eehitleri Cad. No:13",
+"\u015ei\u015fli / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (212) 274 20 00",
+"0 (553) 245 12 90"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K35",
+"label": "K35 Elvankent (Anadolu Liseleri)",
+"type": "AL",
+"name": "ELVANKENT",
+"adres": [
+"Ayy\u0131ld\u0131z Mah. 1669. Cad. No:7",
+"Etimesgut / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (541) 269 09 10",
+"0 (312) 261 07 07"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K36",
+"label": "K36 Mavi\u015fehir (Anadolu Liseleri)",
+"type": "AL",
+"name": "MAV\u0130\u015eEH\u0130R",
+"adres": [
+"Yal\u0131 Mah. 6525 Sk. No:93",
+"Kar\u015f\u0131yaka / \u0130zmir"
+],
+"adres_size": 42,
+"tel": [
+"0 (232) 365 00 35"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K37",
+"label": "K37 Silivri (Anadolu Liseleri)",
+"type": "AL",
+"name": "S\u0130L\u0130VR\u0130",
+"adres": [
+"Alibey Mah. Turgut \u00d6zal Bulvar\u0131",
+"G\u00fcm\u00fc\u015f Sk. No:1",
+"Silivri / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (530) 089 47 57"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K38",
+"label": "K38 Sincan (Anadolu Liseleri)",
+"type": "AL",
+"name": "S\u0130NCAN",
+"adres": [
+"Ahi Evran Mah. Doktor Sk. No:1",
+"Sincan / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 270 51 45"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K39",
+"label": "K39 \u00dcsk\u00fcdar (Anadolu Liseleri)",
+"type": "AL",
+"name": "\u00dcSK\u00dcDAR",
+"adres": [
+"Altunizade Mah. K\u0131s\u0131kl\u0131 Cad. No:33/2",
+"\u00dcsk\u00fcdar / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (216) 651 66 56"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K40",
+"label": "K40 Sancaktepe (Okullar\u0131)",
+"type": "OKUL",
+"name": "SANCAKTEPE",
+"adres": [
+"\u0130n\u00f6n\u00fc Mah. Termal Sk. No:5-7",
+"Sar\u0131gazi, Sancaktepe / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (216) 621 14 15"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K41",
+"label": "K41 S\u0131nav \u0130zmir",
+"type": "KOK",
+"name": "\u0130ZM\u0130R",
+"adres": [],
+"adres_size": 42,
+"tel": [],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K43",
+"label": "K43 Emirler (\u0130leri Kurs)",
+"type": "IK",
+"name": "EM\u0130RLER",
+"adres": [
+"Elvan Mah. Ahi Elvan Cad.",
+"1952. Sk. No:54",
+"Etimesgut / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (505) 082 65 46"
+],
+"tel_size": 60,
+"pasif": false
+},
+{
+"id": "K03",
+"label": "K03 Bat\u0131kent (\u0130leri Kurs)  [PAS\u0130F]",
+"type": "IK",
+"name": "BATIKENT",
+"adres": [
+"Kentkoop Mah. 1868 Sk. No:9",
+"Yenimahalle / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 255 41 30",
+"0 (535) 248 93 50"
+],
+"tel_size": 60,
+"pasif": true
+},
+{
+"id": "K05",
+"label": "K05 \u00c7anakkale (\u0130leri Kurs)  [PAS\u0130F]",
+"type": "IK",
+"name": "\u00c7ANAKKALE",
+"adres": [
+"Kemalpa\u015fa Mah. De\u011firmenlik Sk. No:50",
+"Merkez / \u00c7anakkale"
+],
+"adres_size": 42,
+"tel": [
+"0 (555) 968 55 76",
+"0 (555) 968 55 77"
+],
+"tel_size": 60,
+"pasif": true
+},
+{
+"id": "K07",
+"label": "K07 \u00c7atalca (\u0130leri Kurs)  [PAS\u0130F]",
+"type": "IK",
+"name": "\u00c7ATALCA",
+"adres": [
+"Ferhatpa\u015fa Mah.",
+"Tevfik Erd\u00f6nmez Cad. No:35",
+"\u00c7atalca / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (552) 505 27 01",
+"0 (212) 789 22 92",
+"0 (501) 953 27 01"
+],
+"tel_size": 54,
+"pasif": true
+},
+{
+"id": "K19",
+"label": "K19 Y\u0131ld\u0131z (\u0130leri Kurs)  [PAS\u0130F]",
+"type": "IK",
+"name": "YILDIZ",
+"adres": [
+"Hilal Mah. Sukarno Cad. No:12",
+"\u00c7ankaya / Ankara"
+],
+"adres_size": 42,
+"tel": [
+"0 (312) 442 54 81",
+"0 (554) 494 80 93"
+],
+"tel_size": 60,
+"pasif": true
+},
+{
+"id": "K21",
+"label": "K21 Antalya (Koleji)  [PAS\u0130F]",
+"type": "KOLEJ",
+"name": "ANTALYA",
+"adres": [
+"Aspendos Bulvar\u0131",
+"Top\u00e7ular Mevkii No:208",
+"Muratpa\u015fa / Antalya"
+],
+"adres_size": 42,
+"tel": [
+"444 27 39"
+],
+"tel_size": 60,
+"pasif": true
+},
+{
+"id": "K22",
+"label": "K22 Arnavutk\u00f6y (Koleji)  [PAS\u0130F]",
+"type": "KOLEJ",
+"name": "ARNAVUTK\u00d6Y",
+"adres": [
+"Mustafa Kemal Pa\u015fa Mah.",
+"\u00c7a\u011flag\u00fcl Sk. No:2",
+"Arnavutk\u00f6y / \u0130stanbul"
+],
+"adres_size": 42,
+"tel": [
+"0 (547) 900 20 20",
+"0 (547) 900 21 11"
+],
+"tel_size": 60,
+"pasif": true
+},
+{
+"id": "K29",
+"label": "K29 Mezitli (Koleji)  [PAS\u0130F]",
+"type": "KOLEJ",
+"name": "MEZ\u0130TL\u0130",
+"adres": [
+"\u00c7aml\u0131ca Mah. 38305. Sk. No:12",
+"Mezitli / Mersin"
+],
+"adres_size": 42,
+"tel": [
+"0 (541) 343 93 43"
+],
+"tel_size": 60,
+"pasif": true
+},
+{
+"id": "K31",
+"label": "K31 Tekirda\u011f (Koleji)  [PAS\u0130F]",
+"type": "KOLEJ",
+"name": "TEK\u0130RDA\u011e",
+"adres": [
+"K\u00f6seilyas Mah. Akp\u0131nar Cad. No:49",
+"S\u00fcleymanpa\u015fa / Tekirda\u011f"
+],
+"adres_size": 42,
+"tel": [
+"0 (531) 349 15 59",
+"0 (541) 262 94 07"
+],
+"tel_size": 60,
+"pasif": true
+},
+{
+"id": "K34",
+"label": "K34 Didim (Anadolu-Fen Liseleri)  [PAS\u0130F]",
+"type": "ALF",
+"name": "D\u0130D\u0130M",
+"adres": [
+"Hisar Mah. Atat\u00fcrk Bulvar\u0131 No:295",
+"Didim / Ayd\u0131n"
+],
+"adres_size": 42,
+"tel": [
+"0 (541) 813 42 61"
+],
+"tel_size": 60,
+"pasif": true
+}
+]
+}
